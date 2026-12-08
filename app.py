@@ -17,7 +17,7 @@ def index():
         if imc < 18.5:
             diagnostico = f'Você está abaixo do peso.'
         elif imc < 25:
-            diagnostico = f'Você está no peso ideial.'
+            diagnostico = f'Você está no peso ideal.'
         elif imc < 30:
             diagnostico = f'Você está acima do peso.'
         elif imc < 35:
